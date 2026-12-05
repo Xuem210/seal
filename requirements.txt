@@ -1,0 +1,44 @@
+# YOLOv11 依赖库
+# 基于pyproject.toml和使用说明.md生成
+
+# 核心依赖
+numpy==1.26.4
+matplotlib>=3.3.0
+opencv-python>=4.6.0
+pillow>=7.1.2
+pyyaml>=5.3.1
+requests>=2.23.0
+scipy>=1.4.1
+torch==1.12.1
+torchvision>=0.9.0
+tqdm>=4.64.0
+psutil
+py-cpuinfo
+pandas>=1.1.4
+seaborn>=0.11.0
+ultralytics-thop>=2.0.0
+
+# 可选依赖 (部分改进模型需要)
+timm==0.9.12
+mmcv-full==1.6.2
+
+# 开发依赖 (可选)
+ipython
+pytest
+pytest-cov
+coverage[toml]
+mkdocs>=1.6.0
+mkdocs-material>=9.5.9
+mkdocstrings[python]
+mkdocs-jupyter
+mkdocs-redirects
+mkdocs-ultralytics-plugin>=0.1.8
+mkdocs-macros-plugin>=1.0.5
+
+# 导出依赖 (可选)
+# onnx>=1.12.0
+# coremltools>=7.0
+# openvino>=2024.0.0
+# tensorflow>=2.0.0
+# tensorflowjs>=3.9.0
+# keras

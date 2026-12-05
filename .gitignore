@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# YOLO / dataset caches
+*.cache
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+.DS_Store
